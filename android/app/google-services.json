@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "981455573906",
+    "project_id": "dailynote-e58fe",
+    "storage_bucket": "dailynote-e58fe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:981455573906:android:a85e67d0b4fda234c4274b",
+        "android_client_info": {
+          "package_name": "com.example.daily_note"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "981455573906-qgnsr8vpdnf8bes3vkjcnos3vdqdvt2i.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.daily_note",
+            "certificate_hash": "ff93fa0018732f0c3a3257c734a223a6dda8d198"
+          }
+        },
+        {
+          "client_id": "981455573906-qsobj0gcm0arcbtcfsrbq67m0f9kaek6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5Hi3SqDW_Imo8kRGwlHlcVer2ZmNyKbc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "981455573906-qsobj0gcm0arcbtcfsrbq67m0f9kaek6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

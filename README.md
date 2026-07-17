@@ -58,6 +58,44 @@ Institut Teknologi Garut — 2026
 
 ---
 
+## 🎨 Desain (Figma)
+
+Rancangan UI/UX aplikasi DailyNote dapat dilihat pada link Figma berikut:
+
+🔗 **[DailyNote — Figma Design](https://www.figma.com/design/7ghdnooVwVbkssdAHnqlr0/DailyNote?node-id=1-181&t=X1GxtBE2SQvIDHnx-1)**
+
+---
+
+## 📱 Screenshot Aplikasi
+
+<div align="center">
+
+### Autentikasi
+
+| Login | Register | Sign in Google |
+|:---:|:---:|:---:|
+| ![Login](screenshots/Login.png) | ![Register](screenshots/Register.png) | ![Sign in Google](screenshots/Sign%20in%20Google.png) |
+
+### Beranda & Catatan
+
+| Dashboard | Tambah Catatan | Detail Catatan |
+|:---:|:---:|:---:|
+| ![Dashboard](screenshots/Dashboard.png) | ![Tambah Catatan](screenshots/Tambah_Catatan.png) | ![Detail Catatan](screenshots/Detail_Cacatan.png) |
+
+| Edit Catatan | Notifikasi Edit Catatan | Dashboard setelah Tambah |
+|:---:|:---:|:---:|
+| ![Edit Catatan](screenshots/Edit_Catatan.png) | ![Notifikasi Edit Catatan](screenshots/Notifikasi_Edit_Cacatan.png) | ![Dashboard Update After Tambah Catatan](screenshots/Dashboard_Update_After_Tambah_Catatan.png) |
+
+### Hapus Catatan
+
+| Konfirmasi Hapus | Dashboard setelah Hapus |
+|:---:|:---:|
+| ![Konfirmasi Catatan Dihapus](screenshots/Konfirmasi_Catatan_Dihapus.png) | ![Dashboard Update After Hapus Catatan](screenshots/Dashboard_Update_After_Hapus_Catatan.png) |
+
+</div>
+
+---
+
 ## 📐 Perancangan Aplikasi
 
 ### Alur Aplikasi
